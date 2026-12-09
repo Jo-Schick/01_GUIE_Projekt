@@ -1,5 +1,8 @@
 # Schriftlicher Projektbericht (PSC)
 
+> **Modul:** Grundlagen User Interface Entwicklung · **Dozent/in:** Schöning · **Semester:** WiSe 23/24 (1. Semester) · Medieninformatik, Hochschule Osnabrück
+
+
 11B1350 Grundlagen User Interface Entwicklung  
 Wintersemester 2023/2024  
 Individuelle Projektaufgabe

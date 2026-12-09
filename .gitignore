@@ -1,0 +1,13 @@
+# --- Betriebssystem ---
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# --- IDEs / Editoren ---
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
